@@ -333,7 +333,6 @@ static void dv_no3(void) { RET(DIERR_UNSUPPORTED, 3); }
 static void dv_no4(void) { RET(DIERR_UNSUPPORTED, 4); }
 static void dv_no5(void) { RET(DIERR_UNSUPPORTED, 5); }
 static void dv_ok5(void) { RET(DI_OK, 5); }
-static void dv_ok6(void) { RET(DI_OK, 6); }
 
 /* ---- IDirectInput(2)A ---- */
 /* The IDirectInput object's word at +8: 8 if DirectInput8Create made it. */
